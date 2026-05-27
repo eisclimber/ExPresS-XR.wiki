@@ -20,6 +20,7 @@
   - [Required Packages](Required-Packages)
   - [Reserved Resources](Reserved-Resources)
 - Misc
+  - [AI Helper Setup](AI-Helper-Setup.md)
   - [Converting Real-World Objects to 3D Models](Converting-Real-World-Objects-to-3D-Models)
   - [Customize the Skybox](Customize-the-Skybox)
   - [Importing 3D Models to Unity](Importing-3D-Models-to-Unity)

@@ -24,6 +24,7 @@ Welcome to the ExPresS XR wiki!
   * [Required Packages](Required-Packages)
   * [Reserved Resources](Reserved-Resources)
 * Misc
+  * [AI Helper Setup](AI-Helper-Setup.md)
   * [Converting Real-World Objects to 3D Models](Converting-Real-World-Objects-to-3D-Models)
   * [Customize the Skybox](Customize-the-Skybox)
   * [Importing 3D Models to Unity](Importing-3D-Models-to-Unity)
@@ -34,7 +35,7 @@ Welcome to the ExPresS XR wiki!
 
 ## Code Documentation
 
-xPresSXR.Minigames.CoinThrow Namespace](cointhrow)
+* [ExPresSXR.Minigames.CoinThrow Namespace](cointhrow)
   * [CoinReset](coinreset)
     * [ResetOwnPosition\(\)](resetownposition)
   * [PingPongLinearTween](pingponglineartween)
