@@ -17,13 +17,15 @@ We will need this key later when creating an AI Helper, so keep it at hand.
 ### Creating an AI Helper in Unity
 
 Now for the actual creation of an AI Helper in Unity.
-While in your Unity project, click ExpressXR -> Create AI Helper in the top menu. This will open a wizard which will guide you through the creation of the AI Helper. The first page will just give you further information about what the AI Helper is and how to use it. On the second page, you have the different settings, which we will go through now. 
+While in your Unity project, click ExpressXR -> Create AI Helper in the menu bar of unity at the top of the screen. This will open a wizard which will guide you through the creation of the AI Helper. The first page will just give you further information about what the AI Helper is and how to use it. On the second page, you have the different settings, which we will go through now. 
 
 **Model:** Currently, you have the choice between 3 different OpenAI models. All function the same on the baseline, but they differ in their performance and cost. The more you pay per token, the better the AI answers will be. 
 
 **Interaction Type:** This will decide how the user will start a conversation with the helper. "Speak via Button" means there is a button which you can press to start and stop the conversation. "Speak via Proximity" means there is a visible field around the helper and entering it will start the conversation.
 
-**The upcoming 3 fields specify the behaviour of the Helper and will get sent to OpenAI. Do not enter personal information and describe what the task of the Helper is. Here, writing more is always better than keeping it short.**
+**The upcoming 4 fields specify the behaviour of the Helper and will get sent to OpenAI. Do not enter personal information! Instead, describe what the task of the Helper is. Here, writing more is always better than keeping it short.**
+
+**AI Name:** Give the Guide a Name.
 
 **Topic:** The topic of the museum.
 
